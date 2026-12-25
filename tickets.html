@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InkaBeat 2027 | Tickets</title>
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/tables.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">InkaBeat 2027</a>
+        <button id="menu-button" class="nav-toggle">Menu</button>
+        <nav id="menu" class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lineup.html">Line-up</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="tickets.html" class="current">Tickets</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="booking">
+            <h1>Book your tickets</h1>
+
+            <form id="ticket-form" novalidate>
+
+                <!-- Part 1: contact details -->
+                <fieldset>
+                    <legend>Contact details</legend>
+
+                    <div class="form-group">
+                        <label for="name">Full name</label>
+                        <input type="text" id="name" name="name">
+                        <span class="error" id="name-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email">
+                        <span class="error" id="email-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+51 987 654 321">
+                        <span class="error" id="phone-error"></span>
+                    </div>
+                </fieldset>
+
+                <!-- Part 2: booking choices -->
+                <fieldset>
+                    <legend>Your booking</legend>
+
+                    <div class="form-group">
+                        <label for="quantity">Number of tickets (1 to 10)</label>
+                        <input type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+                        <span class="error" id="quantity-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ticket-type">Ticket type</label>
+                        <select id="ticket-type" name="ticket-type">
+                            <option value="">-- Select --</option>
+                            <option value="general">General (1 day) - S/ 150</option>
+                            <option value="vip">VIP (1 day) - S/ 350</option>
+                            <option value="pass">3-day pass - S/ 400</option>
+                        </select>
+                        <span class="error" id="ticket-type-error"></span>
+                    </div>
+
+                    <!-- Payment methods -->
+                    <fieldset class="payment-options">
+                        <legend>Payment method</legend>
+                        <label><input type="radio" class="payment-radio" name="payment" value="card"> Credit/debit card</label>
+                        <label><input type="radio" class="payment-radio" name="payment" value="paypal"> PayPal</label>
+                        <label><input type="radio" class="payment-radio" name="payment" value="bank transfer"> Bank transfer</label>
+                        <span class="error" id="payment-error"></span>
+                    </fieldset>
+
+                    <div class="form-group">
+                        <label for="requirements">Special requirements (optional)</label>
+                        <textarea id="requirements" name="requirements" rows="4"
+                            placeholder="Accessibility needs, allergies, etc."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="terms" name="terms">
+                            I agree to the terms and conditions
+                        </label>
+                        <span class="error" id="terms-error"></span>
+                    </div>
+                </fieldset>
+
+                <!-- Total price (filled in by js/validation.js) -->
+                <p id="total" class="total-price"></p>
+
+                <!-- Submit and reset buttons -->
+                <div class="form-actions">
+                    <button type="submit" class="btn">Book now</button>
+                    <button type="reset" class="btn btn-secondary">Reset</button>
+                </div>
+
+                <!-- Message shown only when all data is validated -->
+                <div id="confirmation">
+                    <h2>Booking confirmed!</h2>
+                    <p id="confirmation-text"></p>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2027 InkaBeat. All rights reserved.</p>
+    </footer>
+
+    <script src="js/nav.js"></script>
+    <script src="js/validation.js"></script>
+</body>
+
+</html>

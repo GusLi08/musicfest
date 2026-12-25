@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InkaBeat 2027 | Schedule</title>
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/tables.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">InkaBeat 2027</a>
+        <button id="menu-button" class="nav-toggle">Menu</button>
+        <nav id="menu" class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lineup.html">Line-up</a></li>
+                <li><a href="schedule.html" class="current">Schedule</a></li>
+                <li><a href="tickets.html">Tickets</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="schedule">
+            <h1>Schedule</h1>
+
+            <!-- Day filter buttons (controlled by js/schedule.js) -->
+            <div class="day-filter">
+                <button type="button" id="btn-all" class="active">All days</button>
+                <button type="button" id="btn-day1">Day 1 &middot; 16 Apr</button>
+                <button type="button" id="btn-day2">Day 2 &middot; 17 Apr</button>
+                <button type="button" id="btn-day3">Day 3 &middot; 18 Apr</button>
+            </div>
+
+            <!-- Wrapper lets the table scroll sideways on small screens -->
+            <div class="table-wrapper">
+                <table>
+                    <caption>InkaBeat 2027 Performance Schedule</caption>
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Time</th>
+                            <th>Artist</th>
+                            <th>Stage</th>
+                        </tr>
+                    </thead>
+                    
+                    <tbody>
+                        <!-- Day 1 -->
+                        <tr class="day1">
+                            <td>Day 1</td>
+                            <td>18:00</td>
+                            <td>Grupo 5</td>
+                            <td>Inti Stage</td>
+                        </tr>
+                        <tr class="day1">
+                            <td>Day 1</td>
+                            <td>20:00</td>
+                            <td>Don Miguelo</td>
+                            <td>LaBlanquirroja Stage</td>
+                        </tr>
+                        <tr class="day1">
+                            <td>Day 1</td>
+                            <td>22:30</td>
+                            <td>Maluma</td>
+                            <td>Ritmo Main Stage</td>
+                        </tr>
+                        <!-- Day 2 -->
+                        <tr class="day2">
+                            <td>Day 2</td>
+                            <td>17:30</td>
+                            <td>Grupo Frontera</td>
+                            <td>Inti Stage</td>
+                        </tr>
+                        <tr class="day2">
+                            <td>Day 2</td>
+                            <td>20:00</td>
+                            <td>Feid</td>
+                            <td>Ritmo Main Stage</td>
+                        </tr>
+                        <tr class="day2">
+                            <td>Day 2</td>
+                            <td>22:00</td>
+                            <td>Don Miguelo</td>
+                            <td>LaBlanquirroja Stage</td>
+                        </tr>
+                        <!-- Day 3 -->
+                        <tr class="day3">
+                            <td>Day 3</td>
+                            <td>18:00</td>
+                            <td>Grupo Frontera</td>
+                            <td>LaBlanquirroja Stage</td>
+                        </tr>
+                        <tr class="day3">
+                            <td>Day 3</td>
+                            <td>20:30</td>
+                            <td>Grupo 5</td>
+                            <td>Inti Stage</td>
+                        </tr>
+                        <tr class="day3">
+                            <td>Day 3</td>
+                            <td>23:00</td>
+                            <td>Bad Bunny</td>
+                            <td>Ritmo Main Stage</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2027 InkaBeat. All rights reserved.</p>
+    </footer>
+
+    <script src="js/nav.js"></script>
+    <script src="js/schedule.js"></script>
+</body>
+
+</html>

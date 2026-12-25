@@ -1,0 +1,86 @@
+/* ===== layout.css: header, navigation, sections and footer ===== */
+
+/* Header */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0.75rem 1.25rem;
+    background-color: #0d1028;
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+/* Menu button (only on small screens) */
+.nav-toggle {
+    background-color: transparent;
+    border: 2px solid var(--color-primary);
+    color: var(--color-text);
+    font-size: 1rem;
+    padding: 0.4rem 0.9rem;
+    cursor: pointer;
+}
+
+/* Navigation: */
+.main-nav {
+    display: none;
+    width: 100%;
+}
+
+.main-nav.open {
+    display: block;
+}
+
+.main-nav ul {
+    list-style: none;
+}
+
+.main-nav a {
+    display: block;
+    padding: 0.75rem 0;
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 1px solid #3a3a63;
+}
+
+.main-nav a:hover {
+    color: #ffffff;
+    background-color: var(--color-primary);
+}
+
+.main-nav a.current {
+    color: var(--color-primary);
+}
+
+/* Main content */
+main {
+    min-height: 70vh;
+}
+
+main section {
+    padding: 3rem 1.25rem;
+    max-width: 80rem;
+    margin: 0 auto;
+}
+
+.intro {
+    color: var(--color-muted);
+    margin-bottom: 2rem;
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    background-color: var(--color-surface);
+    color: var(--color-muted);
+    font-size: 0.9rem;
+}

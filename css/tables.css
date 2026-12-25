@@ -1,0 +1,60 @@
+/* ===== tables.css: schedule table and day filter buttons ===== */
+
+.day-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 1.5rem;
+}
+
+.day-filter button {
+    padding: 0.6rem 1.2rem;
+    background-color: transparent;
+    color: var(--color-text);
+    border: 2px solid var(--color-primary);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.day-filter button:hover {
+    background-color: #5a1a35;
+}
+
+/* Active day button */
+.day-filter button.active {
+    background-color: var(--color-primary);
+}
+
+/* Allow horizontal scrolling on small screens */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 30rem;
+    border-collapse: collapse;
+    background-color: var(--color-surface);
+}
+
+caption {
+    padding: 0.75rem;
+    font-weight: bold;
+    color: var(--color-muted);
+}
+
+th {
+    background-color: var(--color-primary);
+    text-align: left;
+    padding: 0.9rem 1rem;
+}
+
+td {
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid #3a3a63;
+}
+
+tr:hover td {
+    background-color: #2b2a60;
+}

@@ -1,0 +1,63 @@
+/* ===== base.css: colours, reset and text styles ===== */
+
+/* Colours used throughout the website */
+:root {
+    --color-bg: #14183A;
+    --color-surface: #1e1d44;
+    --color-primary: #CF1B3B;
+    --color-text: #f2f2f2;
+    --color-muted: #b9b2cc;
+    --color-error: #ff6b6b;
+}
+
+/* Reset and box sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+/* Headings for small screen sizes, larger are in responsive.css */
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+    margin-bottom: 0.75rem;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+a {
+    color: var(--color-primary);
+}
+
+/* Make images fit their containers */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Show an outline when navigating with the keyboard */
+a:focus,
+button:focus {
+    outline: 3px solid white;
+    outline-offset: 3px;
+}

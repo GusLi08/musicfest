@@ -1,0 +1,61 @@
+/* ===== responsive.css: styles for larger screens ===== */
+
+/* ----- Tablet: from 600px ----- */
+@media (min-width: 600px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    /* Artist cards: 2 columns */
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 8rem 2rem;
+    }
+}
+
+/* ----- Desktop: from 992px ----- */
+@media (min-width: 992px) {
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    h2 {
+        font-size: 2.2rem;
+    }
+
+    /* Artist cards: 3 columns; key facts: 4 columns */
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .facts {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Menu: button disappears and links go in a row */
+    .nav-toggle {
+        display: none;
+    }
+
+    .main-nav {
+        display: block;
+        width: auto;
+    }
+
+    .main-nav ul {
+        display: flex;
+        gap: 1.5rem;
+    }
+
+    .main-nav a {
+        border-bottom: none;
+        padding: 0.4rem 0.6rem;
+    }
+}
